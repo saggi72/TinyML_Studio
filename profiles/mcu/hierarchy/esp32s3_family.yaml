@@ -1,0 +1,14 @@
+# ESP32-S3 family — reference profile (ADP-M01)
+family_id: esp32s3
+name: ESP32-S3
+architecture_id: xtensa-lx7
+description: Espressif ESP32-S3 series (dual-core Xtensa LX7)
+parent_family_id: null
+metadata: {}
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: Espressif ESP32-S3 datasheet
+evidence:
+  - source_type: datasheet
+    source_name: Espressif ESP32-S3 Series Datasheet
+    document_version: v1.5

@@ -1,0 +1,20 @@
+# ESP32-S3 (ESP32-S3-WROOM-1 module) — reference profile (ADP-M01)
+# Sources: Espressif ESP32-S3 datasheet, ESP32-S3-WROOM-1 module datasheet,
+# ESP32-S3 Technical Reference Manual.
+# Values marked null are NOT verified for this profile and must not be inferred.
+architecture_id: xtensa-lx7
+name: Xtensa LX7
+instruction_set: Xtensa LX7
+word_size_bits: 32
+endianness: LITTLE
+address_space_bits: 32
+supported_abi: []
+metadata:
+  note: Dual-core Xtensa LX7 with vector instructions; exact ABI list not verified.
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: Espressif ESP32-S3 datasheet
+evidence:
+  - source_type: datasheet
+    source_name: Espressif ESP32-S3 Series Datasheet
+    document_version: v1.5

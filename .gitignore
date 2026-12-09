@@ -1,0 +1,45 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime data (must stay out of source control)
+logs/*
+!logs/.gitkeep
+projects/*
+!projects/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+plugins/*
+!plugins/.gitkeep
+*.db
+*.db-journal
+
+# Build artifacts
+*.obj
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+build_*/
+

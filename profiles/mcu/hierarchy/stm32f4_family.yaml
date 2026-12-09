@@ -1,0 +1,14 @@
+# STM32F4 family — reference profile (ADP-M01)
+family_id: stm32f4
+name: STM32F4
+architecture_id: arm-cortex-m4
+description: STM32F4 series (Cortex-M4 with FPU)
+parent_family_id: null
+metadata: {}
+schema_version: 1
+verification_status: VERIFIED
+source: ST DS8626
+evidence:
+  - source_type: datasheet
+    source_name: ST DS8626 STM32F405xx/407xx
+    document_version: DS8626 Rev 12

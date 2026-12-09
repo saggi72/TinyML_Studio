@@ -1,0 +1,48 @@
+# ESP32-S3-DevKitC-1 board — reference profile (ADP-M01)
+# Source: Espressif ESP32-S3-DevKitC-1 user guide.
+# The board carries an ESP32-S3-WROOM-1 module; PSRAM variant is NOT assumed.
+board_id: esp32s3-devkitc-1
+manufacturer: Espressif Systems
+name: ESP32-S3-DevKitC-1
+chip_id: esp32s3
+board_revision: null
+memory:
+  internal_ram_bytes: null
+  internal_flash_bytes: null
+  external_ram_bytes: null
+  external_flash_bytes: null
+  reserved_ram_bytes: null
+  reserved_flash_bytes: null
+  application_ram_budget_bytes: null
+  application_flash_budget_bytes: null
+  memory_type: null
+  memory_bus: null
+  memory_alignment_bytes: null
+  access_constraints: []
+peripherals:
+  - UART
+  - SPI
+  - I2C
+  - USB
+communication_interfaces:
+  - UART
+  - SPI
+  - I2C
+  - USB
+debug_interfaces:
+  - USB-JTAG
+programming_interfaces:
+  - UART
+  - USB
+power_constraints:
+  supply_voltage_v: null
+metadata:
+  note: Wi-Fi/Bluetooth are provided by the module; antenna configuration not verified.
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: Espressif ESP32-S3-DevKitC-1 user guide
+evidence:
+  - source_type: user_guide
+    source_name: Espressif ESP32-S3-DevKitC-1 User Guide
+    document_version: v1.1
+last_verified_at: null

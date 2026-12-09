@@ -1,0 +1,92 @@
+[
+  {
+    "id": "V03-01",
+    "desc": "Bootstrap initializes services and emits application.started",
+    "status": "PASS",
+    "detail": "services=18, started_event=yes"
+  },
+  {
+    "id": "V03-02",
+    "desc": "Project persists across new service instances (restart simulation)",
+    "status": "PASS",
+    "detail": "reopened=Persistence Test, schema=1"
+  },
+  {
+    "id": "V03-03",
+    "desc": "Corrupted project.json is rejected with PROJECT_CORRUPTED",
+    "status": "PASS",
+    "detail": "rejected with PROJECT_CORRUPTED"
+  },
+  {
+    "id": "V03-04",
+    "desc": "Unsupported project schema version rejected",
+    "status": "PASS",
+    "detail": "rejected with PROJECT_SCHEMA_UNSUPPORTED"
+  },
+  {
+    "id": "V03-05",
+    "desc": "Invalid config parse does not overwrite original file",
+    "status": "PASS",
+    "detail": "original file intact after parse failure"
+  },
+  {
+    "id": "V03-06",
+    "desc": "Event bus isolates failing subscribers",
+    "status": "PASS",
+    "detail": "failing subscriber isolated, healthy subscriber received event"
+  },
+  {
+    "id": "V03-07",
+    "desc": "Task cancellation stops work cooperatively",
+    "status": "PASS",
+    "detail": "state=CANCELLED after 1 ticks (of 500)"
+  },
+  {
+    "id": "V03-08",
+    "desc": "Task failure is captured with error message",
+    "status": "PASS",
+    "detail": "state=FAILED, error='intentional'"
+  },
+  {
+    "id": "V03-09",
+    "desc": "Workflow serialize/load roundtrip fidelity",
+    "status": "PASS",
+    "detail": "workflow roundtrip preserves id, nodes, edges"
+  },
+  {
+    "id": "V03-10",
+    "desc": "Cyclic workflow rejected at save time",
+    "status": "PASS",
+    "detail": "cyclic workflow rejected on save"
+  },
+  {
+    "id": "V03-11",
+    "desc": "Hardware profiles load; unverified values stay null",
+    "status": "PASS",
+    "detail": "loaded=2 profiles, all NOT_VERIFIED with null specs"
+  },
+  {
+    "id": "V03-12",
+    "desc": "Duplicate hardware target_id rejected",
+    "status": "PASS",
+    "detail": "duplicate target_id rejected"
+  },
+  {
+    "id": "V03-13",
+    "desc": "Deployment reports NOT_IMPLEMENTED for both modes",
+    "status": "PASS",
+    "detail": "both deployment modes honestly report NOT_IMPLEMENTED"
+  },
+  {
+    "id": "V03-14",
+    "desc": "GUI launches, runs event loop, exits cleanly",
+    "status": "PASS",
+    "detail": "GUI event loop exited with code 0"
+  },
+  {
+    "id": "V03-15",
+    "desc": "Log records forwarded to GUI event bus",
+    "status": "PASS",
+    "detail": "log record forwarded to event bus as log.message"
+  }
+]

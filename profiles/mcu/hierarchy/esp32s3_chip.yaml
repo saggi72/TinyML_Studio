@@ -1,0 +1,92 @@
+# ESP32-S3 chip — reference profile (ADP-M01)
+# Sources: Espressif ESP32-S3 Series Datasheet v1.5, ESP32-S3 Technical Reference Manual.
+# RAM/Flash values are NOMINAL device/module capacities, not usable application budgets.
+# PSRAM presence depends on the module variant and is NOT assumed here.
+chip_id: esp32s3
+manufacturer: Espressif Systems
+family_id: esp32s3
+architecture_id: xtensa-lx7
+part_number: ESP32-S3
+cpu:
+  architecture: Xtensa LX7
+  instruction_set: Xtensa LX7
+  word_size_bits: 32
+  frequency_hz: 240000000
+  core_count: 2
+  fpu: null
+  dsp: null
+  simd: null
+  cache_bytes: null
+  accelerator: null
+memory:
+  internal_ram_bytes: 524288
+  internal_flash_bytes: null
+  external_ram_bytes: null
+  external_flash_bytes: null
+  reserved_ram_bytes: null
+  reserved_flash_bytes: null
+  application_ram_budget_bytes: null
+  application_flash_budget_bytes: null
+  memory_type: SRAM
+  memory_bus: null
+  memory_alignment_bytes: null
+  access_constraints: []
+peripheral_capabilities:
+  - UART
+  - SPI
+  - I2C
+  - USB
+  - WIFI
+  - BLUETOOTH
+toolchain_capabilities:
+  - compiler_id: xtensa-esp32s3-elf-gcc
+    compiler_family: GCC
+    supported_architectures:
+      - xtensa-lx7
+    supported_languages:
+      - C
+      - C++
+    supported_standards:
+      - C99
+      - C11
+      - C++17
+    supported_abi: []
+    supported_optimization_levels:
+      - O0
+      - O1
+      - O2
+      - O3
+      - Os
+    linker_support: true
+    debug_support: true
+    version_constraints: null
+runtime_capabilities: []
+execution_modes:
+  - BARE_METAL
+  - FREERTOS
+storage_modes:
+  - EMBEDDED_MODEL
+  - INTERNAL_FLASH
+  - EXTERNAL_FLASH
+communication_interfaces:
+  - UART
+  - SPI
+  - I2C
+  - USB
+  - WIFI
+  - BLUETOOTH
+metadata:
+  note: >-
+    FreeRTOS is listed because ESP-IDF ships FreeRTOS as its kernel; runtime compatibility
+    for TinyML inference is NOT_VERIFIED. FPU/DSP/PSRAM are NOT_VERIFIED for this profile.
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: Espressif ESP32-S3 datasheet v1.5
+evidence:
+  - source_type: datasheet
+    source_name: Espressif ESP32-S3 Series Datasheet
+    document_version: v1.5
+    notes: Dual-core Xtensa LX7 up to 240 MHz, 512 KB SRAM
+  - source_type: reference_manual
+    source_name: ESP32-S3 Technical Reference Manual
+last_verified_at: null

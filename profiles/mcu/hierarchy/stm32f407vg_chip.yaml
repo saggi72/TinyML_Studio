@@ -1,0 +1,89 @@
+# STM32F407VG — reference chip profile (ADP-M01)
+# Sources: ST DS8626 Rev 12 (datasheet), ST RM0090 Rev 20 (reference manual).
+# RAM/Flash are NOMINAL device capacities, not usable application budgets.
+chip_id: stm32f407vg
+manufacturer: STMicroelectronics
+family_id: stm32f4
+architecture_id: arm-cortex-m4
+part_number: STM32F407VGT6
+cpu:
+  architecture: ARM Cortex-M4
+  instruction_set: ARMv7E-M
+  word_size_bits: 32
+  frequency_hz: 168000000
+  core_count: 1
+  fpu: true
+  dsp: true
+  simd: null
+  cache_bytes: null
+  accelerator: null
+memory:
+  internal_ram_bytes: 196608
+  internal_flash_bytes: 1048576
+  external_ram_bytes: null
+  external_flash_bytes: null
+  reserved_ram_bytes: null
+  reserved_flash_bytes: null
+  application_ram_budget_bytes: null
+  application_flash_budget_bytes: null
+  memory_type: SRAM / Flash
+  memory_bus: null
+  memory_alignment_bytes: null
+  access_constraints: []
+peripheral_capabilities:
+  - UART
+  - SPI
+  - I2C
+  - CAN
+  - USB
+  - ETHERNET
+toolchain_capabilities:
+  - compiler_id: arm-none-eabi-gcc
+    compiler_family: GCC
+    supported_architectures:
+      - arm-cortex-m4
+    supported_languages:
+      - C
+      - C++
+    supported_standards:
+      - C99
+      - C11
+      - C++17
+    supported_abi:
+      - AAPCS
+    supported_optimization_levels:
+      - O0
+      - O1
+      - O2
+      - O3
+      - Os
+    linker_support: true
+    debug_support: true
+    version_constraints: null
+runtime_capabilities: []
+execution_modes:
+  - BARE_METAL
+storage_modes:
+  - EMBEDDED_MODEL
+  - INTERNAL_FLASH
+communication_interfaces:
+  - UART
+  - SPI
+  - I2C
+  - CAN
+  - USB
+  - ETHERNET
+metadata:
+  note: FreeRTOS support and runtime compatibility are NOT_VERIFIED for this profile.
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: ST DS8626 Rev 12 / RM0090 Rev 20
+evidence:
+  - source_type: datasheet
+    source_name: ST DS8626 STM32F405xx/407xx
+    document_version: DS8626 Rev 12
+    notes: 192 KB SRAM, 1 MB Flash, 168 MHz, FPU, DSP instructions
+  - source_type: reference_manual
+    source_name: ST RM0090
+    document_version: RM0090 Rev 20
+last_verified_at: null

@@ -1,0 +1,22 @@
+# SAMPLE PROFILE - NOT VERIFIED
+# Values are placeholders for development only. Do not treat as verified hardware data.
+target_id: stm32f407-discovery-sample
+manufacturer: STMicroelectronics
+board_name: STM32F407 Discovery (SAMPLE)
+chip_name: STM32F407VG
+category: mcu
+architecture: ARM Cortex-M4
+cpu: null
+ram_bytes: null
+flash_bytes: null
+compiler: null
+runtime: null
+supported_formats: []
+supported_operators: []
+supported_data_types: []
+capabilities: []
+schema_version: 1
+verification_status: NOT_VERIFIED
+source_information:
+  source: sample
+  reference: "Phase 01 sample profile - replace with verified data"

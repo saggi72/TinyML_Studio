@@ -1,0 +1,22 @@
+# STM32F407VG — reference profile (ADP-M01)
+# Sources: ST RM0090 (reference manual), ST DS8626 (STM32F405xx/407xx datasheet),
+# STM32F407 Discovery kit user manual UM1472.
+# Values marked null are NOT verified for this profile and must not be inferred.
+architecture_id: arm-cortex-m4
+name: ARM Cortex-M4
+instruction_set: ARMv7E-M
+word_size_bits: 32
+endianness: LITTLE
+address_space_bits: 32
+supported_abi:
+  - AAPCS
+metadata:
+  fpu: single-precision
+schema_version: 1
+verification_status: VERIFIED
+source: ST RM0090 / DS8626
+evidence:
+  - source_type: datasheet
+    source_name: ST DS8626 STM32F405xx/407xx
+    document_version: DS8626 Rev 12
+    notes: Cortex-M4 core, ARMv7E-M, single-precision FPU

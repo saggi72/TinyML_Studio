@@ -1,0 +1,22 @@
+# SAMPLE PROFILE - NOT VERIFIED
+# Values are placeholders for development only. Do not treat as verified hardware data.
+target_id: esp32s3-sample
+manufacturer: Espressif Systems
+board_name: ESP32-S3 (SAMPLE)
+chip_name: ESP32-S3
+category: mcu
+architecture: Xtensa LX7
+cpu: null
+ram_bytes: null
+flash_bytes: null
+compiler: null
+runtime: null
+supported_formats: []
+supported_operators: []
+supported_data_types: []
+capabilities: []
+schema_version: 1
+verification_status: NOT_VERIFIED
+source_information:
+  source: sample
+  reference: "Phase 01 sample profile - replace with verified data"

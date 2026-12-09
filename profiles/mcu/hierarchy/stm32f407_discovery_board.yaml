@@ -1,0 +1,50 @@
+# STM32F407 Discovery board — reference profile (ADP-M01)
+# Source: ST UM1472 (Discovery kit with STM32F407VG MCU user manual).
+# The board exposes a subset of chip interfaces; it has no external RAM/Flash fitted.
+board_id: stm32f407-discovery
+manufacturer: STMicroelectronics
+name: STM32F407 Discovery
+chip_id: stm32f407vg
+board_revision: MB997
+memory:
+  internal_ram_bytes: null
+  internal_flash_bytes: null
+  external_ram_bytes: null
+  external_flash_bytes: null
+  reserved_ram_bytes: null
+  reserved_flash_bytes: null
+  application_ram_budget_bytes: null
+  application_flash_budget_bytes: null
+  memory_type: null
+  memory_bus: null
+  memory_alignment_bytes: null
+  access_constraints: []
+peripherals:
+  - UART
+  - SPI
+  - I2C
+  - CAN
+  - USB
+communication_interfaces:
+  - UART
+  - SPI
+  - I2C
+  - CAN
+  - USB
+debug_interfaces:
+  - ST-LINK/V2-A
+programming_interfaces:
+  - SWD
+  - JTAG
+power_constraints:
+  supply_voltage_v: null
+metadata:
+  note: Ethernet PHY is not fitted on this board; ETHERNET is therefore not exposed.
+schema_version: 1
+verification_status: PARTIALLY_VERIFIED
+source: ST UM1472
+evidence:
+  - source_type: user_manual
+    source_name: ST UM1472 Discovery kit with STM32F407VG MCU
+    document_version: UM1472 Rev 5
+last_verified_at: null
