@@ -97,6 +97,7 @@ $env:PYTHONPATH = "src"
 
 ## 7. Tài liệu liên quan
 
+- **`results/`** — **kết quả thực đo của phase này** (evidence files + báo cáo tổng hợp)
 - `HARDWARE_SETUP.md` — tools, wiring, UART route
 - `FIRMWARE_HARNESS_PROTOCOL.md` — frame format
 - `BENCHMARK_METHOD.md` — timing methodology

@@ -1,0 +1,38 @@
+{
+  "generator_version": "vs1-a-1.0.0",
+  "spec_hash": "b25f284e164e7f8645235bc60b5a338403f184ec18092038343336c3cd0396db",
+  "dataset_version_id": "synthetic-v1",
+  "dataset_label": "SYNTHETIC",
+  "model_kind": "random_forest",
+  "seed": 42,
+  "feature_count": 28,
+  "class_names": [
+    "bearing",
+    "imbalance",
+    "looseness",
+    "normal"
+  ],
+  "artifact_sha256": "c384f9464e6b117bcbd5230a966cd6c74c4d151fb8d178e28bfbbeb49a212066",
+  "resource_estimate": {
+    "method": "ESTIMATED",
+    "spec_hash": "b25f284e164e7f8645235bc60b5a338403f184ec18092038343336c3cd0396db",
+    "ram_static_bytes": 3188,
+    "ram_breakdown": {
+      "hann_window": 1024,
+      "fft_real_buffer": 1024,
+      "fft_imag_buffer": 1024,
+      "hann_ready_flag": 4,
+      "feature_vector": 112
+    },
+    "flash_data_bytes": 14938,
+    "flash_breakdown": {
+      "model_data": 14938,
+      "dsp_code": 6395
+    },
+    "stack_bytes": "UNKNOWN",
+    "code_size": "UNKNOWN",
+    "notes": "Static RAM counts .bss buffers only. Stack is separate and UNKNOWN until STATIC_ANALYSIS (-fstack-usage) or MEASURED (stack painting)."
+  },
+  "parity_status": "PASSED",
+  "warnings": []
+}

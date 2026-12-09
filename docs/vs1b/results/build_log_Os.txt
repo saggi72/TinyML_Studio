@@ -1,0 +1,19 @@
+$ gcc -c startup_stm32f407.c
+
+$ gcc -c main.c
+
+$ gcc -c tinyml_harness.c
+
+$ gcc -c test_vectors.c
+
+$ gcc -c tinyml_model.c
+
+$ gcc -c tinyml_model_data.c
+
+$ gcc -c tinyml_dsp.c
+
+$ gcc link
+
+$ size
+   text	   data	    bss	    dec	    hex	filename
+  15336	     80	   7416	  22832	   5930	C:\Users\sangnm5\AppData\Local\Temp\vs1b_results\deploy\firmware\build_Os\tinyml_firmware.elf

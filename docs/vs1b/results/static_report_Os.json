@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "text": 15336,
+    "data": 80,
+    "bss": 7416,
+    "flash_total": 15416,
+    "ram_total": 7496
+  },
+  "attribution": [],
+  "stack_usage": [],
+  "worst_case_stack": null,
+  "stack_resolvable": false,
+  "model_and_dsp_footprint": {
+    "text": 0,
+    "data": 0,
+    "bss": 0
+  },
+  "notes": [
+    "no -fstack-usage data: worst-case stack is UNKNOWN"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "report_id": "83a6920f38804c03bb3ad2081ddad082",
+  "model_id": "6ce4442fa98e4dca96a57764d80ceba9",
+  "model_version": 1,
+  "artifact_format": "NATIVE_C",
+  "artifact_version_id": "6ce4442fa98e4dca96a57764d80ceba9-v1",
+  "artifact_checksum": "b25f284e164e7f8645235bc60b5a338403f184ec18092038343336c3cd0396db",
+  "target_profile_id": "stm32f407-discovery-target",
+  "target_profile_hash": "a2dcd5d44222a80a440263ff3aadd57fe01b93da6c4525615ffd4148c27b9b67",
+  "runtime_id": "native-c",
+  "runtime_descriptor_version": 1,
+  "deployment_contract_id": null,
+  "runtime_config": {},
+  "checks": [
+    {
+      "check_id": "MODEL_FORMAT",
+      "status": "NOT_VERIFIED",
+      "reason": "format NATIVE_C is declared supported",
+      "evidence": [
+        "descriptor:native-c"
+      ],
+      "details": {}
+    },
+    {
+      "check_id": "OPERATOR_COVERAGE",
+      "status": "UNKNOWN",
+      "reason": "model declares no operators (not inspected or graph-less model)",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "DTYPE_QUANTIZATION",
+      "status": "UNKNOWN",
+      "reason": "model declares no tensor schemas",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "ARCHITECTURE_FEATURES",
+      "status": "UNKNOWN",
+      "reason": "runtime descriptor declares no supported architectures",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "TOOLCHAIN",
+      "status": "SUPPORTED",
+      "reason": "runtime declares no toolchain requirements",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "EXECUTION_MODEL",
+      "status": "UNKNOWN",
+      "reason": "deployment contract does not specify an execution mode",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "STORAGE_MODE",
+      "status": "UNKNOWN",
+      "reason": "deployment contract does not specify a storage mode",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "RESOURCE_PRECHECK",
+      "status": "UNKNOWN",
+      "reason": "no ESTIMATED resource value and/or application budget available",
+      "evidence": [],
+      "details": {}
+    },
+    {
+      "check_id": "INSTALLATION",
+      "status": "UNKNOWN",
+      "reason": "runtime installation status: UNKNOWN",
+      "evidence": [],
+      "details": {
+        "installation_status": "UNKNOWN"
+      }
+    }
+  ],
+  "overall_status": "UNKNOWN",
+  "generator_version": "adp-m03.1",
+  "content_hash": "41af9c130bf075d32833c981a0a559b671c0cb01fe2d15f2ec01148831a17eb5",
+  "created_at": "2026-12-09T09:01:25.352290+00:00"
+}

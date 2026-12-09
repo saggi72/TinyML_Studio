@@ -1,0 +1,236 @@
+{
+  "compiler": "msvc",
+  "feature_results": [
+    {
+      "name": "channel_a_mean",
+      "max_abs_error": 1.731085777501029e-08,
+      "max_rel_error": 3.2416688865487035e-05,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_std",
+      "max_abs_error": 2.460249500790823e-07,
+      "max_rel_error": 2.6386948008888823e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_rms",
+      "max_abs_error": 2.9805407175675924e-07,
+      "max_rel_error": 3.150330789166659e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_min",
+      "max_abs_error": 1.1816406253473133e-07,
+      "max_rel_error": 5.772254977506337e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_max",
+      "max_abs_error": 6.115722639421506e-08,
+      "max_rel_error": 5.26156845335577e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_peak_to_peak",
+      "max_abs_error": 2.3114013636416075e-07,
+      "max_rel_error": 9.311213212812544e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_skewness",
+      "max_abs_error": 1.8900301124169516e-07,
+      "max_rel_error": 0.00017750025607796738,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_kurtosis",
+      "max_abs_error": 3.2564782106447865e-06,
+      "max_rel_error": 1.3189994470520985e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_crest_factor",
+      "max_abs_error": 7.159617929630713e-07,
+      "max_rel_error": 3.396780426861073e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_zero_crossing_rate",
+      "max_abs_error": 7.421362635540163e-09,
+      "max_rel_error": 5.9138983501960674e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_fft_band_0",
+      "max_abs_error": 1.1699306845525115e-06,
+      "max_rel_error": 1.0844783773746956e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_fft_band_1",
+      "max_abs_error": 5.108105810558428e-07,
+      "max_rel_error": 5.063459241655693e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_fft_band_2",
+      "max_abs_error": 2.923875980914703e-08,
+      "max_rel_error": 3.1928918712476633e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_a_fft_band_3",
+      "max_abs_error": 0.0,
+      "max_rel_error": 0.0,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_mean",
+      "max_abs_error": 8.313082160149587e-09,
+      "max_rel_error": 1.9684005404295626e-05,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_std",
+      "max_abs_error": 2.291005645194133e-07,
+      "max_rel_error": 3.8885189962740074e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_rms",
+      "max_abs_error": 1.9656771221843172e-07,
+      "max_rel_error": 3.025580253138369e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_min",
+      "max_abs_error": 5.846405026765922e-08,
+      "max_rel_error": 4.790187781660834e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_max",
+      "max_abs_error": 5.658721913270881e-08,
+      "max_rel_error": 4.268642186162305e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_peak_to_peak",
+      "max_abs_error": 2.299804688910001e-07,
+      "max_rel_error": 9.374037047343318e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_skewness",
+      "max_abs_error": 4.1828770691587636e-07,
+      "max_rel_error": 1.604690768236435e-05,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_kurtosis",
+      "max_abs_error": 2.340221008534371e-06,
+      "max_rel_error": 1.3058578598094242e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_crest_factor",
+      "max_abs_error": 7.771554559887761e-07,
+      "max_rel_error": 3.030083267444204e-07,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_zero_crossing_rate",
+      "max_abs_error": 7.421362635540163e-09,
+      "max_rel_error": 5.9138983501960674e-08,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_fft_band_0",
+      "max_abs_error": 8.319040794013688e-07,
+      "max_rel_error": 1.1021896072620264e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_fft_band_1",
+      "max_abs_error": 1.7172954819288933e-07,
+      "max_rel_error": 3.4844101235273987e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_fft_band_2",
+      "max_abs_error": 1.2682778900013902e-08,
+      "max_rel_error": 3.1487791741617175e-06,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    },
+    {
+      "name": "channel_b_fft_band_3",
+      "max_abs_error": 0.0,
+      "max_rel_error": 0.0,
+      "tolerance_abs": 0.01,
+      "tolerance_rel": 0.01,
+      "passed": true
+    }
+  ],
+  "class_agreement": 1.0,
+  "mismatches": [],
+  "explained_mismatches": 0,
+  "unexplained_mismatches": 0,
+  "max_score_difference": 0.0,
+  "passed": true,
+  "status": "PASSED"
+}
